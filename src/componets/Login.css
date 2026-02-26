@@ -1,0 +1,102 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f3f4f6;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.text {
+  text-align: center;
+}
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+}
+.welcome {
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+.login-box {
+  background: #fff;
+  width: 340px;
+  padding: 30px;
+  border-radius: 10px;
+  margin: 40px auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+.login-box label {
+  font-size: 14px;
+  display: block;
+  margin-bottom: 6px;
+}
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+.password-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+.forgot {
+  font-size: 13px;
+  color: #444;
+  text-decoration: none;
+}
+.password-wrapper {
+  position: relative;
+}
+
+.signin-btn {
+  width: 100%;
+  padding: 12px;
+  background: #0d1321;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 6px;
+}
+.divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 20px 0;
+}
+.google-btn,
+.saml-btn {
+  width: 100%;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+.signup {
+  font-size: 14px;
+  color: #444;
+}
+.signup:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
